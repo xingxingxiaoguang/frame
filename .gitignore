@@ -1,0 +1,49 @@
+# ---- 图片与二进制文件：不进版本库 ----
+*.png
+*.gif
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.ico
+*.icns
+*.svgz
+*.pdf
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.eot
+*.mp3
+*.ogg
+*.wav
+*.m4a
+*.mp4
+*.webm
+*.zip
+*.tar
+*.tgz
+*.gz
+*.7z
+*.rar
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.wasm
+__pycache__/
+.DS_Store
+
+# ---- 依赖包：站点压缩原样的打包代码，不进版本库 ----
+# 报告引用的阅读版在 source/pretty/；这些原始包是抓下来的站点文件，
+# 重新下载的方法见 README.md「重新抓取站点代码」。
+source/page/index-*.js
+source/page/index-*.css
+source/page/startup-*.js
+source/page/chunks/
+source/module/

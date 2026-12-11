@@ -1,0 +1,14 @@
+A 24-frame pixel-art attack animation sprite sheet of the character in the reference image: he draws a handgun, raises it with both hands, aims toward the LEFT edge of the frame, fires ONE shot, absorbs the recoil, then lowers the gun and returns to his starting pose.
+
+The image is a 6-column by 4-row grid of 24 equal square cells, exactly one animation frame per cell, read left to right, then top to bottom. The 24 frames form one continuous, evenly timed motion of about one second.
+
+Frame timeline (the character turns into a three-quarter view facing screen-left while aiming):
+ 1-2  Starting pose, identical to the reference (standing, empty hands).
+ 3-5  He rotates his torso toward screen-left and draws a compact dark-steel handgun with his right hand, bringing it up across his chest.
+ 6-8  Both hands grip the gun and raise it to eye level; arms extend toward screen-left; he sights along the barrel and holds briefly (anticipation).
+ 9    THE SHOT: a bright muzzle flash (white core, yellow-orange star) bursts from the barrel toward screen-left; one brass shell casing flips out to the upper right; his upper body is jolted backward.
+10-11 Recoil peak: arms kicked upward, shoulders and head pushed back; the flash shrinks to an orange spark with a puff of pale smoke at the muzzle.
+12-14 Recoil recovery: arms settle back to the aimed position; a thin smoke wisp rises from the barrel.
+15-18 He holds the aim for a moment, then begins to lower the gun.
+19-22 He lowers the gun, turns his torso back toward the viewer and relaxes his stance.
+23-24 Final pose identical to the starting pose, so the animation can loop back into idle.

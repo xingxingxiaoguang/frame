@@ -1,0 +1,30 @@
+OPENAI_API_KEY is set.
+Calling Image API (edit) with 1 image(s).
+Traceback (most recent call last):
+  File "/Users/xxxg/.codex/skills/.system/imagegen/scripts/image_gen.py", line 1030, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/xxxg/.codex/skills/.system/imagegen/scripts/image_gen.py", line 1025, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/Users/xxxg/.codex/skills/.system/imagegen/scripts/image_gen.py", line 859, in _edit
+    result = client.images.edit(**request)
+  File "/Users/xxxg/.codex/image-api-runtime/lib/python3.13/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/xxxg/.codex/image-api-runtime/lib/python3.13/site-packages/openai/resources/images.py", line 768, in edit
+    return self._post(
+           ~~~~~~~~~~^
+        "/images/edits",
+        ^^^^^^^^^^^^^^^^
+    ...<14 lines>...
+        stream_cls=Stream[ImageEditStreamEvent],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/xxxg/.codex/image-api-runtime/lib/python3.13/site-packages/openai/_base_client.py", line 1484, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxg/.codex/image-api-runtime/lib/python3.13/site-packages/openai/_base_client.py", line 1258, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - The model 'gpt-image-2.6-flare' does not support the 'input_fidelity' parameter.
+[exit code: 1]
